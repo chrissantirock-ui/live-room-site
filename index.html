@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Room — The 8-Track Tape Studio in Your Pocket</title>
+<meta name="description" content="Live Room is a free 8-track tape studio that runs in your browser. Record whole performances in one room, the way records were cut in the 1960s and 70s.">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<style>
+  :root{
+    --bg:#191817; --bg2:#221f1c; --panel:#2a2723; --brass:#c9a35f; --brass2:#e8c987;
+    --cream:#f3e9d2; --muted:#b8ab90; --walnut:#5a3d26; --red:#d8492b;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  a{color:var(--brass2)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{display:flex;align-items:center;gap:14px;padding:18px 0}
+  header img{width:52px;height:52px;border-radius:12px}
+  header .name{font-size:26px;letter-spacing:.5px;color:var(--cream)}
+  header .tag{color:var(--muted);font-size:14px;font-style:italic}
+  .btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-family:Verdana,sans-serif;
+       font-size:15px;font-weight:bold;padding:13px 26px;border-radius:30px;letter-spacing:.4px}
+  .btn:hover{background:#ef5a36}
+  .btn.ghost{background:transparent;border:2px solid var(--brass);color:var(--brass2)}
+  header .btn{margin-left:auto;padding:10px 20px;font-size:14px}
+  .hero{text-align:center;padding:34px 0 10px}
+  .hero h1{font-size:clamp(34px,6vw,58px);line-height:1.12;font-weight:normal}
+  .hero h1 em{color:var(--brass2);font-style:italic}
+  .hero p.sub{color:var(--muted);font-size:clamp(16px,2.4vw,20px);max-width:680px;margin:18px auto 26px}
+  .hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+  .hero img.heroimg{width:100%;max-width:760px;border-radius:18px;border:1px solid #3a352e;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+  .strip{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:26px 0 4px;color:var(--muted);
+         font-family:Verdana,sans-serif;font-size:12.5px;letter-spacing:1.6px;text-transform:uppercase}
+  .strip span{border:1px solid #3a352e;border-radius:20px;padding:6px 14px;background:var(--bg2)}
+  section{padding:52px 0 8px}
+  h2{font-size:clamp(26px,4vw,36px);font-weight:normal;text-align:center;margin-bottom:8px}
+  h2 em{color:var(--brass2)}
+  .lede{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 30px}
+  video{width:100%;max-width:760px;display:block;margin:0 auto;border-radius:18px;border:1px solid #3a352e;background:#000}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid #3a352e;border-radius:14px;padding:22px}
+  .card h3{color:var(--brass2);font-size:19px;margin-bottom:8px;font-weight:normal}
+  .card p{color:var(--muted);font-size:15px}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+  .split img{width:100%;border-radius:18px;border:1px solid #3a352e}
+  .split p{color:var(--muted);margin-bottom:14px}
+  .split p strong{color:var(--cream)}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;text-align:center}
+  .step{background:var(--bg2);border:1px solid #3a352e;border-radius:14px;padding:24px 18px}
+  .step .n{display:inline-block;width:40px;height:40px;line-height:40px;border-radius:50%;background:var(--walnut);
+           color:var(--brass2);font-size:19px;margin-bottom:12px}
+  .step p{color:var(--muted);font-size:15px}
+  .final{text-align:center;padding:56px 0 20px}
+  .final p{color:var(--muted);margin:14px auto 24px;max-width:560px}
+  footer{border-top:1px solid #3a352e;margin-top:48px;padding:22px 0 34px;text-align:center;color:var(--muted);
+         font-size:13.5px;font-family:Verdana,sans-serif}
+  @media (max-width:720px){ .split{grid-template-columns:1fr} header .tag{display:none} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img src="assets/icon.png" alt="Live Room app icon">
+    <div>
+      <div class="name">Live Room</div>
+      <div class="tag">Record like it's 1972.</div>
+    </div>
+    <a class="btn" href="https://chrissantirock-ui.github.io/live-room/">Try it free</a>
+  </header>
+
+  <div class="hero">
+    <h1>The 8-track tape studio<br><em>in your pocket.</em></h1>
+    <p class="sub">Live Room turns your phone into the kind of studio records were made in during the
+    1960s and 70s — one room, whole performances, tape warmth and all. No account. No downloads. Nothing leaves your device.</p>
+    <div class="cta">
+      <a class="btn" href="https://chrissantirock-ui.github.io/live-room/">Open the studio</a>
+      <a class="btn ghost" href="#watch">Watch it roll</a>
+    </div>
+    <img class="heroimg" src="assets/hero.jpg" alt="A phone running Live Room on a studio desk, beside a guitar and headphones">
+    <div class="strip">
+      <span>8 tracks</span><span>Tape saturation</span><span>Plate &amp; spring reverb</span>
+      <span>Bounce-down</span><span>Live mixdown</span><span>24-bit WAV export</span>
+    </div>
+  </div>
+
+  <section id="watch">
+    <h2>Watch it <em>roll</em></h2>
+    <p class="lede">Reels turning, needles bouncing, tape doing what tape does.</p>
+    <video controls preload="metadata" poster="assets/hero.jpg">
+      <source src="assets/promo.mp4" type="video/mp4">
+      Your browser cannot play this video — but the studio itself will run fine.
+    </video>
+  </section>
+
+  <section>
+    <h2>Built like a machine, <em>played like an instrument</em></h2>
+    <p class="lede">No waveforms to chop up. No endless undo. You commit to takes the way they did — and the record sounds alive because of it.</p>
+    <div class="grid">
+      <div class="card"><h3>Eight tracks, that's the deal</h3><p>A 1-inch 8-track, like the studios had. Arrange smart, play it right, and eight is plenty — it was plenty for them.</p></div>
+      <div class="card"><h3>The live room sound</h3><p>Place your players in the room and let the instruments bleed into each other's tracks a little. That bleed is the glue on every great old record.</p></div>
+      <div class="card"><h3>Bounce like they bounced</h3><p>Ping-pong tracks down to free up space. Every bounce is a new tape generation, and the highs soften a touch — just like the real thing.</p></div>
+      <div class="card"><h3>Punch in on the fly</h3><p>Drop in and out while the tape rolls to fix a line or land a solo, with clean crossfades and no clicks.</p></div>
+      <div class="card"><h3>Period effects only</h3><p>Plate reverb, spring reverb, tape echo and slapback. Tube-style compression and a simple 3-band console EQ on every track.</p></div>
+      <div class="card"><h3>Mixdown is a performance</h3><p>When it's time, you ride the faders while the tape plays and Live Room prints your mix in real time — then exports a 24-bit WAV master.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="split">
+      <img src="assets/room.jpg" alt="A musician recording at home in a warm, wood-paneled room">
+      <div>
+        <h2 style="text-align:left">Made for the room <em>you're in</em></h2>
+        <p><strong>Your living room is the studio now.</strong> Live Room was built for the way those records were actually made — people playing together in a space, captured whole, with the room itself as part of the sound.</p>
+        <p>Arm a track, count in, and play the song all the way through. Varispeed for a little magic, wow and flutter for a little life, hiss if you want it honest.</p>
+        <p>It runs in the browser on <strong>iPhone, iPad, Android and desktop</strong> — add it to your home screen and it behaves like any app on your phone.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Three steps to <em>rolling</em></h2>
+    <p class="lede">From opening the box to a finished master in one sitting.</p>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><p><strong style="color:var(--cream)">Open the studio</strong><br>Tap the button, load the house band reel or start a fresh one, and allow the microphone.</p></div>
+      <div class="step"><span class="n">2</span><p><strong style="color:var(--cream)">Play it live</strong><br>Arm your tracks, set your places in the room, and record whole takes. Bounce and punch in as needed.</p></div>
+      <div class="step"><span class="n">3</span><p><strong style="color:var(--cream)">Ride the mix</strong><br>Roll the mixdown, work the faders by hand, and export your 24-bit WAV master.</p></div>
+    </div>
+  </section>
+
+  <div class="final">
+    <h2>Free while it finds <em>its ears</em></h2>
+    <p>Live Room is in open testing. It costs nothing, asks for nothing, and keeps everything on your own device. Try it, make something, and tell us what breaks.</p>
+    <a class="btn" href="https://chrissantirock-ui.github.io/live-room/">Open Live Room — it's free</a>
+  </div>
+
+  <footer>
+    Live Room — an 8-track tape studio for the browser. By Rocky Santiago.<br>
+    Free to use · No account · No data collected — your music never leaves your device.
+  </footer>
+
+</div>
+</body>
+</html>
